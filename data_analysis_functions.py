@@ -38,8 +38,14 @@ def display_bar_graph_for_numerical_feature(df, independent_variable_name, group
 
     group_labels = []
 
-    for min, max in groups:
-        group = df[(df[independent_variable_name] >= min) & (df[independent_variable_name] <= max)]
+    for min, max in groups[:-1]:
+        if max > min:
+            group = df[(df[independent_variable_name] >= min) & (df[independent_variable_name] < max)]
+            group_labels.append(f"{int(min)}-{int(max) - 1}")
+        else:
+            group = df[df[independent_variable_name] == min]
+            group_labels.append(f"{int(min)}-{int(max)}")
+        
         group_count = len(group)
 
         subscriptions_count = len(group[group["y"] == "yes"])
@@ -51,9 +57,27 @@ def display_bar_graph_for_numerical_feature(df, independent_variable_name, group
         
         subscription_percentages.append(subscription_percentage)
 
-        group_labels.append(f"{int(min)}-{int(max)}")
+    min, max = groups[-1]
+
+    group = df[(df[independent_variable_name] >= min) & (df[independent_variable_name] <= max)]
+    group_count = len(group)
+
+    subscriptions_count = len(group[group["y"] == "yes"])
+
+    if group_count > 0:
+        subscription_percentage = (subscriptions_count / group_count) * 100
+    else:
+        subscription_percentage = 0
+        
+    subscription_percentages.append(subscription_percentage)
+
+    if max > df[independent_variable_name].max():
+        max = df[independent_variable_name].max()
+
+    group_labels.append(f"{int(min)}-{int(max)}")
     
     display_bar_graph(group_labels, subscription_percentages, title, xlabel, ylabel, grid_axis, figsize_x, figsize_y, rotation)
+
 
 # After that, let's create a reusable function for calculating a single frequency of a y variable value and another feature's 
 # value combination
@@ -112,7 +136,7 @@ def get_ranges(df, numeric_independent_variable_name, step):
 
     ranges = []
 
-    for i in range(min, max + 1, step + 1):
+    for i in range(min, max + 1, step):
         range_start = i
         range_end = 0
 
