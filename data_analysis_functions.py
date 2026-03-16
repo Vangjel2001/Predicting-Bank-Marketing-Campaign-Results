@@ -154,8 +154,14 @@ def get_ranges_through_percentiles(df, numeric_independent_variable_name, percen
     ranges = []
 
     for i in range(0, 100, percentile_step):
-        range_start = df[numeric_independent_variable_name].quantile(i / 100) 
-        range_end = df[numeric_independent_variable_name].quantile((i + percentile_step) / 100) 
+        range_start = df[numeric_independent_variable_name].quantile(i / 100)
+
+        end = i + percentile_step
+
+        if end <= 100: 
+            range_end = df[numeric_independent_variable_name].quantile((end) / 100)
+        else:
+            range_end = df[numeric_independent_variable_name].quantile(1)
 
         interval = (range_start, range_end)
 
