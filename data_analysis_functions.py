@@ -14,7 +14,7 @@ def display_pie_chart(frequencies, title, colors = ["green", "red"], autopct = '
     plt.show()
 
 # Next, let's create a reusable function for displaying bar graphs
-def display_bar_graph(x_values, y_values, title, xlabel, ylabel, grid_axis = "y", figsize_x = 14, figsize_y = 6):
+def display_bar_graph(x_values, y_values, title, xlabel, ylabel, grid_axis = "y", figsize_x = 14, figsize_y = 6, rotation = 0):
     plt.figure(figsize = (figsize_x, figsize_y))
 
     plt.bar(x_values, y_values)
@@ -22,6 +22,8 @@ def display_bar_graph(x_values, y_values, title, xlabel, ylabel, grid_axis = "y"
     plt.title(title)
     plt.xlabel(xlabel)
     plt.ylabel(ylabel)
+
+    plt.xticks(rotation = rotation)
 
     plt.grid(axis = grid_axis)
 
@@ -31,7 +33,7 @@ def display_bar_graph(x_values, y_values, title, xlabel, ylabel, grid_axis = "y"
 # frequency of yes subscription status on the y axis and a numerical
 # feature's groups on the x axis
 def display_bar_graph_for_numerical_feature(df, independent_variable_name, groups, xlabel, title, grid_axis = "y", 
-    ylabel = "Percentage of Subscriptions", figsize_x = 14, figsize_y = 6):
+    ylabel = "Percentage of Subscriptions", figsize_x = 14, figsize_y = 6, rotation = 0):
     subscription_percentages = []
 
     group_labels = []
@@ -49,9 +51,9 @@ def display_bar_graph_for_numerical_feature(df, independent_variable_name, group
         
         subscription_percentages.append(subscription_percentage)
 
-        group_labels.append(f"{min}-{max}")
+        group_labels.append(f"{int(min)}-{int(max)}")
     
-    display_bar_graph(group_labels, subscription_percentages, title, xlabel, ylabel, grid_axis, figsize_x, figsize_y)
+    display_bar_graph(group_labels, subscription_percentages, title, xlabel, ylabel, grid_axis, figsize_x, figsize_y, rotation)
 
 # After that, let's create a reusable function for calculating a single frequency of a y variable value and another feature's 
 # value combination
@@ -120,6 +122,20 @@ def get_ranges(df, numeric_independent_variable_name, step):
             range_end = i + step
 
         ranges.append((range_start, range_end))
+    
+    return ranges
+
+# Next, let's create a function that returns equally split ranges of a numerical variable based on percentiles
+def get_ranges_through_percentiles(df, numeric_independent_variable_name, percentile_step = 10):
+    ranges = []
+
+    for i in range(0, 100, percentile_step):
+        range_start = df[numeric_independent_variable_name].quantile(i / 100) 
+        range_end = df[numeric_independent_variable_name].quantile((i + percentile_step) / 100) 
+
+        interval = (range_start, range_end)
+
+        ranges.append(interval)
     
     return ranges
 
