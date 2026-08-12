@@ -1,0 +1,8 @@
+{
+    "scikit-learn": "1.5.1",
+    "imbalanced-learn": "0.12.3",
+    "xgboost": "3.3.0",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "joblib": "1.4.2"
+}

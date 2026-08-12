@@ -1,0 +1,8 @@
+{
+    "Random Forest": 0.2396666666666667,
+    "XGBoost": 0.2003740668296814,
+    "Linear SVM": -0.6180288059865243,
+    "MLPClassifier": 0.20432047887724897,
+    "Decision Tree": 0.18181818181818182,
+    "Logistic Regression": 0.20838067003471183
+}

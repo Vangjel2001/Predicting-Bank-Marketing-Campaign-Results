@@ -1,0 +1,111 @@
+{
+    "random_forest_none": {
+        "model__max_depth": null,
+        "model__min_samples_split": 5,
+        "model__n_estimators": 200
+    },
+    "random_forest_undersampling": {
+        "model__max_depth": 10,
+        "model__min_samples_split": 5,
+        "model__n_estimators": 200
+    },
+    "random_forest_smotenc": {
+        "model__max_depth": 10,
+        "model__min_samples_split": 5,
+        "model__n_estimators": 200
+    },
+    "xgboost_none": {
+        "model__subsample": 1.0,
+        "model__n_estimators": 300,
+        "model__max_depth": 5,
+        "model__learning_rate": 0.05,
+        "model__colsample_bytree": 0.8
+    },
+    "xgboost_undersampling": {
+        "model__subsample": 0.8,
+        "model__n_estimators": 200,
+        "model__max_depth": 5,
+        "model__learning_rate": 0.1,
+        "model__colsample_bytree": 0.8
+    },
+    "xgboost_smotenc": {
+        "model__subsample": 1.0,
+        "model__n_estimators": 300,
+        "model__max_depth": 5,
+        "model__learning_rate": 0.05,
+        "model__colsample_bytree": 1.0
+    },
+    "svm_none": {
+        "model__C": 0.01,
+        "model__loss": "squared_hinge",
+        "model__tol": 0.001
+    },
+    "svm_undersampling": {
+        "model__C": 0.01,
+        "model__loss": "squared_hinge",
+        "model__tol": 0.0001
+    },
+    "svm_smotenc": {
+        "model__C": 0.01,
+        "model__loss": "squared_hinge",
+        "model__tol": 0.0001
+    },
+    "mlp_none": {
+        "model__learning_rate_init": 0.001,
+        "model__hidden_layer_sizes": [
+            64,
+            32
+        ],
+        "model__alpha": 0.001,
+        "model__activation": "tanh"
+    },
+    "mlp_undersampling": {
+        "model__learning_rate_init": 0.001,
+        "model__hidden_layer_sizes": [
+            128
+        ],
+        "model__alpha": 0.001,
+        "model__activation": "relu"
+    },
+    "mlp_smotenc": {
+        "model__learning_rate_init": 0.001,
+        "model__hidden_layer_sizes": [
+            64
+        ],
+        "model__alpha": 0.01,
+        "model__activation": "relu"
+    },
+    "decision_tree_none": {
+        "model__criterion": "entropy",
+        "model__max_depth": 10,
+        "model__min_samples_leaf": 2,
+        "model__min_samples_split": 5
+    },
+    "decision_tree_undersampling": {
+        "model__criterion": "entropy",
+        "model__max_depth": 10,
+        "model__min_samples_leaf": 2,
+        "model__min_samples_split": 5
+    },
+    "decision_tree_smotenc": {
+        "model__criterion": "gini",
+        "model__max_depth": 10,
+        "model__min_samples_leaf": 1,
+        "model__min_samples_split": 2
+    },
+    "logistic_regression_none": {
+        "model__solver": "liblinear",
+        "model__penalty": "l1",
+        "model__C": 0.1
+    },
+    "logistic_regression_undersampling": {
+        "model__solver": "liblinear",
+        "model__penalty": "l1",
+        "model__C": 0.1
+    },
+    "logistic_regression_smotenc": {
+        "model__solver": "liblinear",
+        "model__penalty": "l1",
+        "model__C": 0.01
+    }
+}
