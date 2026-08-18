@@ -107,5 +107,33 @@
         "model__solver": "liblinear",
         "model__penalty": "l1",
         "model__C": 0.01
+    },
+    "random_forest_cost_sensitive": {
+        "model__max_depth": null,
+        "model__min_samples_split": 5,
+        "model__n_estimators": 200
+    },
+    "xgboost_cost_sensitive": {
+        "model__subsample": 1.0,
+        "model__n_estimators": 100,
+        "model__max_depth": 5,
+        "model__learning_rate": 0.1,
+        "model__colsample_bytree": 0.8
+    },
+    "svm_cost_sensitive": {
+        "model__C": 0.01,
+        "model__loss": "squared_hinge",
+        "model__tol": 0.001
+    },
+    "decision_tree_cost_sensitive": {
+        "model__criterion": "gini",
+        "model__max_depth": 10,
+        "model__min_samples_leaf": 1,
+        "model__min_samples_split": 5
+    },
+    "logistic_regression_cost_sensitive": {
+        "model__solver": "liblinear",
+        "model__penalty": "l1",
+        "model__C": 0.1
     }
 }
