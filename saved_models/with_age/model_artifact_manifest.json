@@ -1,0 +1,163 @@
+[
+    {
+        "artifact_key": "random_forest_none",
+        "display_model_name": "Random Forest",
+        "strategy": "No Handling",
+        "age_setting": "With age",
+        "joblib_filename": "random_forest_none.joblib"
+    },
+    {
+        "artifact_key": "random_forest_smotenc",
+        "display_model_name": "Random Forest",
+        "strategy": "SMOTENC",
+        "age_setting": "With age",
+        "joblib_filename": "random_forest_smotenc.joblib"
+    },
+    {
+        "artifact_key": "random_forest_undersampling",
+        "display_model_name": "Random Forest",
+        "strategy": "Undersampling",
+        "age_setting": "With age",
+        "joblib_filename": "random_forest_undersampling.joblib"
+    },
+    {
+        "artifact_key": "random_forest_cost_sensitive",
+        "display_model_name": "Random Forest",
+        "strategy": "Cost Sensitive",
+        "age_setting": "With age",
+        "joblib_filename": "random_forest_cost_sensitive.joblib"
+    },
+    {
+        "artifact_key": "xgboost_none",
+        "display_model_name": "XGBoost",
+        "strategy": "No Handling",
+        "age_setting": "With age",
+        "joblib_filename": "xgboost_none.joblib"
+    },
+    {
+        "artifact_key": "xgboost_smotenc",
+        "display_model_name": "XGBoost",
+        "strategy": "SMOTENC",
+        "age_setting": "With age",
+        "joblib_filename": "xgboost_smotenc.joblib"
+    },
+    {
+        "artifact_key": "xgboost_undersampling",
+        "display_model_name": "XGBoost",
+        "strategy": "Undersampling",
+        "age_setting": "With age",
+        "joblib_filename": "xgboost_undersampling.joblib"
+    },
+    {
+        "artifact_key": "xgboost_cost_sensitive",
+        "display_model_name": "XGBoost",
+        "strategy": "Cost Sensitive",
+        "age_setting": "With age",
+        "joblib_filename": "xgboost_cost_sensitive.joblib"
+    },
+    {
+        "artifact_key": "svm_none",
+        "display_model_name": "SVM",
+        "strategy": "No Handling",
+        "age_setting": "With age",
+        "joblib_filename": "svm_none.joblib"
+    },
+    {
+        "artifact_key": "svm_smotenc",
+        "display_model_name": "SVM",
+        "strategy": "SMOTENC",
+        "age_setting": "With age",
+        "joblib_filename": "svm_smotenc.joblib"
+    },
+    {
+        "artifact_key": "svm_undersampling",
+        "display_model_name": "SVM",
+        "strategy": "Undersampling",
+        "age_setting": "With age",
+        "joblib_filename": "svm_undersampling.joblib"
+    },
+    {
+        "artifact_key": "svm_cost_sensitive",
+        "display_model_name": "SVM",
+        "strategy": "Cost Sensitive",
+        "age_setting": "With age",
+        "joblib_filename": "svm_cost_sensitive.joblib"
+    },
+    {
+        "artifact_key": "mlp_none",
+        "display_model_name": "MLP",
+        "strategy": "No Handling",
+        "age_setting": "With age",
+        "joblib_filename": "mlp_none.joblib"
+    },
+    {
+        "artifact_key": "mlp_smotenc",
+        "display_model_name": "MLP",
+        "strategy": "SMOTENC",
+        "age_setting": "With age",
+        "joblib_filename": "mlp_smotenc.joblib"
+    },
+    {
+        "artifact_key": "mlp_undersampling",
+        "display_model_name": "MLP",
+        "strategy": "Undersampling",
+        "age_setting": "With age",
+        "joblib_filename": "mlp_undersampling.joblib"
+    },
+    {
+        "artifact_key": "decision_tree_none",
+        "display_model_name": "Decision Tree",
+        "strategy": "No Handling",
+        "age_setting": "With age",
+        "joblib_filename": "decision_tree_none.joblib"
+    },
+    {
+        "artifact_key": "decision_tree_smotenc",
+        "display_model_name": "Decision Tree",
+        "strategy": "SMOTENC",
+        "age_setting": "With age",
+        "joblib_filename": "decision_tree_smotenc.joblib"
+    },
+    {
+        "artifact_key": "decision_tree_undersampling",
+        "display_model_name": "Decision Tree",
+        "strategy": "Undersampling",
+        "age_setting": "With age",
+        "joblib_filename": "decision_tree_undersampling.joblib"
+    },
+    {
+        "artifact_key": "decision_tree_cost_sensitive",
+        "display_model_name": "Decision Tree",
+        "strategy": "Cost Sensitive",
+        "age_setting": "With age",
+        "joblib_filename": "decision_tree_cost_sensitive.joblib"
+    },
+    {
+        "artifact_key": "logistic_regression_none",
+        "display_model_name": "Logistic Regression",
+        "strategy": "No Handling",
+        "age_setting": "With age",
+        "joblib_filename": "logistic_regression_none.joblib"
+    },
+    {
+        "artifact_key": "logistic_regression_smotenc",
+        "display_model_name": "Logistic Regression",
+        "strategy": "SMOTENC",
+        "age_setting": "With age",
+        "joblib_filename": "logistic_regression_smotenc.joblib"
+    },
+    {
+        "artifact_key": "logistic_regression_undersampling",
+        "display_model_name": "Logistic Regression",
+        "strategy": "Undersampling",
+        "age_setting": "With age",
+        "joblib_filename": "logistic_regression_undersampling.joblib"
+    },
+    {
+        "artifact_key": "logistic_regression_cost_sensitive",
+        "display_model_name": "Logistic Regression",
+        "strategy": "Cost Sensitive",
+        "age_setting": "With age",
+        "joblib_filename": "logistic_regression_cost_sensitive.joblib"
+    }
+]
