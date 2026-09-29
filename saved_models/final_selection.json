@@ -1,0 +1,19 @@
+{
+    "selected_artifact_key": "xgboost_none",
+    "model_name": "XGBoost",
+    "strategy": "No Handling",
+    "age_setting": "With age",
+    "best_parameters": {
+        "model__subsample": 1.0,
+        "model__n_estimators": 300,
+        "model__max_depth": 5,
+        "model__learning_rate": 0.05,
+        "model__colsample_bytree": 0.8
+    },
+    "cv_pr_auc_mean": 45.46,
+    "cv_pr_auc_std": 1.34,
+    "best_cv_pr_auc_standard_error": 0.5992662179699436,
+    "one_se_cutoff": 44.86073378203006,
+    "reason_for_selection": "Mean PR-AUC meets the one-standard-error-style cutoff. No Handling is the simplest qualifying training strategy; this configuration has the lowest mean fit time among qualifying No Handling configurations.",
+    "serialized_model_path": "saved_models/with_age/xgboost_none.joblib"
+}
