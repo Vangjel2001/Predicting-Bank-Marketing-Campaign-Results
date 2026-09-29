@@ -1,0 +1,17 @@
+{
+    "model": "XGBoost",
+    "strategy": "No Handling",
+    "artifact_key": "xgboost_none",
+    "best_parameters": {
+        "model__subsample": 1.0,
+        "model__n_estimators": 300,
+        "model__max_depth": 5,
+        "model__learning_rate": 0.05,
+        "model__colsample_bytree": 0.8
+    },
+    "threshold": 0.28608237504959105,
+    "score_method": "predict_proba[:, 1]",
+    "age_included": true,
+    "target_call_volume": 0.1,
+    "serialized_model_path": "saved_models/final/final_model_with_age.joblib"
+}
