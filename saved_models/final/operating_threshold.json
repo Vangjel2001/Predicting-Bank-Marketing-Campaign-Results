@@ -1,0 +1,12 @@
+{
+    "model": "XGBoost",
+    "strategy": "No Handling",
+    "artifact_key": "xgboost_none",
+    "score_method": "predict_proba[:, 1]",
+    "threshold": 0.28608237504959105,
+    "target_call_volume": 0.1,
+    "achieved_development_predicted_positive_rate": 0.10000552975005529,
+    "development_oof_precision_at_threshold": 0.5123030135471385,
+    "development_oof_recall_at_threshold": 0.43795792956747814,
+    "diagnostic_label": "DEVELOPMENT/OOF diagnostics; not final performance estimates"
+}
