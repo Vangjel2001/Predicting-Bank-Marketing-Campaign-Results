@@ -1,0 +1,98 @@
+{
+    "model": "XGBoost",
+    "strategy": "No Handling",
+    "age_included": false,
+    "search_type": "RandomizedSearchCV",
+    "n_iter": 10,
+    "random_state": 22,
+    "cv": {
+        "type": "StratifiedKFold",
+        "n_splits": 5,
+        "shuffle": true,
+        "random_state": 22
+    },
+    "scoring": {
+        "accuracy": "accuracy",
+        "f1": "f1",
+        "precision": "precision",
+        "recall": "recall",
+        "specificity": "recall_score(pos_label=0)",
+        "roc_auc": "roc_auc",
+        "pr_auc": "average_precision"
+    },
+    "refit": "pr_auc",
+    "param_distributions": {
+        "model__n_estimators": [
+            100,
+            200,
+            300
+        ],
+        "model__learning_rate": [
+            0.01,
+            0.05,
+            0.1
+        ],
+        "model__max_depth": [
+            3,
+            4,
+            5
+        ],
+        "model__subsample": [
+            0.8,
+            1.0
+        ],
+        "model__colsample_bytree": [
+            0.8,
+            1.0
+        ]
+    },
+    "best_parameters": {
+        "model__subsample": 1.0,
+        "model__n_estimators": 100,
+        "model__max_depth": 5,
+        "model__learning_rate": 0.1,
+        "model__colsample_bytree": 0.8
+    },
+    "cv_pr_auc_mean": 0.4542442883280559,
+    "cv_pr_auc_std": 0.009372183010248513,
+    "cv_pr_auc_fold_scores": [
+        0.44316070979651917,
+        0.4502490403497179,
+        0.4502965492235055,
+        0.47096144539975937,
+        0.4565536968707778
+    ],
+    "mean_fit_time_seconds": 0.20931615829467773,
+    "numeric_columns": [
+        "balance",
+        "day",
+        "campaign",
+        "pdays",
+        "previous"
+    ],
+    "categorical_columns": [
+        "job",
+        "marital",
+        "education",
+        "default",
+        "housing",
+        "loan",
+        "contact",
+        "month",
+        "poutcome"
+    ],
+    "categorical_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        13
+    ],
+    "development_row_count": 36168,
+    "test_row_count": 9043,
+    "serialized_model_path": "saved_models/without_age/final_model_without_age.joblib"
+}
