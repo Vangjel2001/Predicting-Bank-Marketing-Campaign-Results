@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="735" viewBox="0 0 940 735" role="img" aria-label="Top 20 transformed model-specific importances">
+<rect width="100%" height="100%" fill="white"/>
+<text x="22" y="31" font-size="20" font-family="Arial, sans-serif" font-weight="bold" fill="#182c45">Top 20 transformed model-specific importances</text>
+<text x="22" y="55" font-size="12" font-family="Arial, sans-serif" fill="#52647a">Fitted tree importance for numeric columns and individual one-hot levels.</text>
+<line x1="350.0" y1="82" x2="350.0" y2="690" stroke="#65758a" stroke-width="1"/>
+<text x="335" y="108" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#263b53">cat__poutcome_success</text>
+<rect x="350.0" y="94" width="440.0" height="18" fill="#2672ae"/>
+<text x="808" y="108" font-size="12" font-family="Arial, sans-serif" fill="#263b53">+0.2842</text>
+<text x="335" y="138" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#263b53">cat__contact_unknown</text>
+<rect x="350.0" y="124" width="163.9" height="18" fill="#2672ae"/>
+<text x="808" y="138" font-size="12" font-family="Arial, sans-serif" fill="#263b53">+0.1058</text>
+<text x="335" y="168" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#263b53">cat__housing_no</text>
+<rect x="350.0" y="154" width="82.9" height="18" fill="#2672ae"/>
+<text x="808" y="168" font-size="12" font-family="Arial, sans-serif" fill="#263b53">+0.0535</text>
+<text x="335" y="198" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#263b53">cat__month_apr</text>
+<rect x="350.0" y="184" width="80.3" height="18" fill="#2672ae"/>
+<text x="808" y="198" font-size="12" font-family="Arial, sans-serif" fill="#263b53">+0.0519</text>
+<text x="335" y="228" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#263b53">cat__housing_yes</text>
+<rect x="350.0" y="214" width="74.4" height="18" fill="#2672ae"/>
+<text x="808" y="228" font-size="12" font-family="Arial, sans-serif" fill="#263b53">+0.0480</text>
+<text x="335" y="258" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#263b53">cat__month_mar</text>
+<rect x="350.0" y="244" width="71.5" height="18" fill="#2672ae"/>
+<text x="808" y="258" font-size="12" font-family="Arial, sans-serif" fill="#263b53">+0.0462</text>
+<text x="335" y="288" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#263b53">cat__month_oct</text>
+<rect x="350.0" y="274" width="44.4" height="18" fill="#2672ae"/>
+<text x="808" y="288" font-size="12" font-family="Arial, sans-serif" fill="#263b53">+0.0287</text>
+<text x="335" y="318" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#263b53">cat__month_jun</text>
+<rect x="350.0" y="304" width="38.4" height="18" fill="#2672ae"/>
+<text x="808" y="318" font-size="12" font-family="Arial, sans-serif" fill="#263b53">+0.0248</text>
+<text x="335" y="348" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#263b53">cat__month_sep</text>
+<rect x="350.0" y="334" width="38.1" height="18" fill="#2672ae"/>
+<text x="808" y="348" font-size="12" font-family="Arial, sans-serif" fill="#263b53">+0.0246</text>
+<text x="335" y="378" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#263b53">cat__month_feb</text>
+<rect x="350.0" y="364" width="36.0" height="18" fill="#2672ae"/>
+<text x="808" y="378" font-size="12" font-family="Arial, sans-serif" fill="#263b53">+0.0233</text>
+<text x="335" y="408" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#263b53">cat__poutcome_failure</text>
+<rect x="350.0" y="394" width="31.4" height="18" fill="#2672ae"/>
+<text x="808" y="408" font-size="12" font-family="Arial, sans-serif" fill="#263b53">+0.0203</text>
+<text x="335" y="438" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#263b53">cat__month_jul</text>
+<rect x="350.0" y="424" width="26.1" height="18" fill="#2672ae"/>
+<text x="808" y="438" font-size="12" font-family="Arial, sans-serif" fill="#263b53">+0.0169</text>
+<text x="335" y="468" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#263b53">cat__contact_cellular</text>
+<rect x="350.0" y="454" width="26.0" height="18" fill="#2672ae"/>
+<text x="808" y="468" font-size="12" font-family="Arial, sans-serif" fill="#263b53">+0.0168</text>
+<text x="335" y="498" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#263b53">cat__loan_no</text>
+<rect x="350.0" y="484" width="24.2" height="18" fill="#2672ae"/>
+<text x="808" y="498" font-size="12" font-family="Arial, sans-serif" fill="#263b53">+0.0156</text>
+<text x="335" y="528" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#263b53">cat__month_aug</text>
+<rect x="350.0" y="514" width="22.4" height="18" fill="#2672ae"/>
+<text x="808" y="528" font-size="12" font-family="Arial, sans-serif" fill="#263b53">+0.0145</text>
+<text x="335" y="558" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#263b53">cat__month_nov</text>
+<rect x="350.0" y="544" width="21.8" height="18" fill="#2672ae"/>
+<text x="808" y="558" font-size="12" font-family="Arial, sans-serif" fill="#263b53">+0.0141</text>
+<text x="335" y="588" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#263b53">num__pdays</text>
+<rect x="350.0" y="574" width="20.6" height="18" fill="#2672ae"/>
+<text x="808" y="588" font-size="12" font-family="Arial, sans-serif" fill="#263b53">+0.0133</text>
+<text x="335" y="618" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#263b53">cat__poutcome_other</text>
+<rect x="350.0" y="604" width="19.2" height="18" fill="#2672ae"/>
+<text x="808" y="618" font-size="12" font-family="Arial, sans-serif" fill="#263b53">+0.0124</text>
+<text x="335" y="648" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#263b53">cat__loan_yes</text>
+<rect x="350.0" y="634" width="18.1" height="18" fill="#2672ae"/>
+<text x="808" y="648" font-size="12" font-family="Arial, sans-serif" fill="#263b53">+0.0117</text>
+<text x="335" y="678" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#263b53">cat__month_dec</text>
+<rect x="350.0" y="664" width="16.4" height="18" fill="#2672ae"/>
+<text x="808" y="678" font-size="12" font-family="Arial, sans-serif" fill="#263b53">+0.0106</text>
+</svg>
