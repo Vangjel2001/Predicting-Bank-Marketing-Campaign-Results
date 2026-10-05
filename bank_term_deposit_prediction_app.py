@@ -5,7 +5,7 @@ import math
 from numbers import Integral, Real
 from pathlib import Path
 import tkinter as tk
-from tkinter import messagebox, ttk
+from tkinter import font as tkfont, messagebox, ttk
 
 import joblib
 import pandas as pd
@@ -35,6 +35,16 @@ FIELD_LABELS = {
     "previous": "Previous contacts",
     "poutcome": "Previous campaign outcome",
 }
+
+
+def increase_default_fonts(root):
+    """Make the Tk fonts used by standard widgets one point larger."""
+    for name in root.tk.call("font", "names"):
+        if name.startswith("Tk"):
+            named_font = tkfont.nametofont(name, root=root)
+            size = int(named_font.cget("size"))
+            if size:
+                named_font.configure(size=size + (1 if size > 0 else -1))
 
 
 class InputValidationError(ValueError):
@@ -177,6 +187,7 @@ class TermDepositApp:
         self.root = root
         self.predictor = predictor
         self.variables = {}
+        increase_default_fonts(root)
         root.title("Bank term-deposit prediction — academic prototype")
         root.geometry("1040x720")
         root.minsize(850, 650)
@@ -185,7 +196,7 @@ class TermDepositApp:
         outer.pack(fill="both", expand=True)
         ttk.Label(
             outer, text=predictor.metadata["model_display_name"],
-            font=("Arial", 19, "bold"),
+            font=("Arial", 20, "bold"),
         ).pack(anchor="w")
         ttk.Label(
             outer,
@@ -228,7 +239,7 @@ class TermDepositApp:
             anchor="w", pady=(14, 8)
         )
         self.result = ttk.Label(outer, text="Enter all fields, then select Predict subscription.",
-                                font=("Arial", 12, "bold"))
+                                font=("Arial", 13, "bold"))
         self.result.pack(anchor="w", pady=(2, 5))
         ttk.Label(
             outer,
