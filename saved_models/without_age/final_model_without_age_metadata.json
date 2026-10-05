@@ -94,5 +94,100 @@
     ],
     "development_row_count": 36168,
     "test_row_count": 9043,
-    "serialized_model_path": "saved_models/without_age/final_model_without_age.joblib"
+    "serialized_model_path": "saved_models/without_age/final_model_without_age.joblib",
+    "model_display_name": "XGBoost - No Handling - Without Age",
+    "model_family": "XGBoost",
+    "model_file_path": "saved_models/without_age/final_model_without_age.joblib",
+    "operating_threshold_metadata_path": "saved_models/without_age/operating_threshold.json",
+    "operating_threshold": 0.2794016003608703,
+    "target_call_volume": 0.1,
+    "age_required": false,
+    "duration_required": false,
+    "expected_original_input_columns": [
+        "job",
+        "marital",
+        "education",
+        "default",
+        "balance",
+        "housing",
+        "loan",
+        "contact",
+        "day",
+        "month",
+        "campaign",
+        "pdays",
+        "previous",
+        "poutcome"
+    ],
+    "numeric_input_types": {
+        "balance": "integer",
+        "day": "integer",
+        "campaign": "integer",
+        "pdays": "integer",
+        "previous": "integer"
+    },
+    "categorical_options": {
+        "job": [
+            "admin.",
+            "blue-collar",
+            "entrepreneur",
+            "housemaid",
+            "management",
+            "retired",
+            "self-employed",
+            "services",
+            "student",
+            "technician",
+            "unemployed",
+            "unknown"
+        ],
+        "marital": [
+            "divorced",
+            "married",
+            "single"
+        ],
+        "education": [
+            "primary",
+            "secondary",
+            "tertiary",
+            "unknown"
+        ],
+        "default": [
+            "no",
+            "yes"
+        ],
+        "housing": [
+            "no",
+            "yes"
+        ],
+        "loan": [
+            "no",
+            "yes"
+        ],
+        "contact": [
+            "cellular",
+            "telephone",
+            "unknown"
+        ],
+        "month": [
+            "apr",
+            "aug",
+            "dec",
+            "feb",
+            "jan",
+            "jul",
+            "jun",
+            "mar",
+            "may",
+            "nov",
+            "oct",
+            "sep"
+        ],
+        "poutcome": [
+            "failure",
+            "other",
+            "success",
+            "unknown"
+        ]
+    }
 }
